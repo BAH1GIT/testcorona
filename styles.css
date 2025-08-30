@@ -1,0 +1,40 @@
+body {
+    margin: 0;
+    padding: 0;
+    height: 500vh;
+}
+
+.sec1 {
+    width: 100%;
+    height: 50vh;
+    background-color: aquamarine;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+span ::after{
+    content: "bonjour";
+    font-size: larger;
+    font-style: italic;
+    font-weight: bold;
+    color: orangered;
+    animation-name: example;
+    animation-duration: 100s;
+    animation-delay:4s;
+}
+@keyframes example{
+    0%{content: "bonjour";}
+    50% {content: "bonsoir";}
+    100%{content: "bone nuit";}
+}
+
+h2 {
+    top: 0;
+    right: 23px;
+    position: fixed;
+    font-size: larger;
+    font-style: italic;
+    font-weight: bold;
+    color: orangered;
+}
